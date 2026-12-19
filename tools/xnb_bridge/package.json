@@ -1,0 +1,10 @@
+{
+  "name": "xnb-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local offline XNB unpacker bridge powered by lybell-art/xnb-js",
+  "dependencies": {
+    "xnb": "^1.3.0-a"
+  }
+}

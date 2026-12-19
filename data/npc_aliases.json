@@ -1,0 +1,2208 @@
+{
+  "version": "1.0",
+  "groups": [
+    "原版",
+    "SVE",
+    "里奇赛德村",
+    "东斯卡普",
+    "七宗罪(SDS)",
+    "自制NPC"
+  ],
+  "canonical_redirects": {
+    "parrotboy": "Leo",
+    "safariguy": "ProfessorSnail",
+    "mr.qi": "MrQi",
+    "mr qi": "MrQi",
+    "rasmodius": "Wizard",
+    "gunthersilvian": "Gunther",
+    "marlonfay": "Marlon",
+    "morrisfay": "Morris"
+  },
+  "npcs": [
+    {
+      "id": "Abigail",
+      "zh": "阿比盖尔",
+      "group": "原版",
+      "ko": [
+        "애비게일"
+      ],
+      "aliases": [
+        "阿比",
+        "紫发",
+        "Abby",
+        "abi",
+        "abby"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Alex",
+      "zh": "亚历克斯",
+      "group": "原版",
+      "ko": [
+        "알렉스"
+      ],
+      "aliases": [
+        "阿莱克斯",
+        "运动男",
+        "阿历克斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Bear",
+      "zh": "熊",
+      "group": "原版",
+      "ko": [
+        "곰"
+      ],
+      "aliases": [
+        "森林熊"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Birdie",
+      "zh": "伯蒂",
+      "group": "原版",
+      "ko": [
+        "버디"
+      ],
+      "aliases": [
+        "鸟婆婆",
+        "老奶奶"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Bouncer",
+      "zh": "保镖",
+      "group": "原版",
+      "ko": [
+        "경비원"
+      ],
+      "aliases": [
+        "门卫"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Caroline",
+      "zh": "卡罗琳",
+      "group": "原版",
+      "ko": [
+        "캐롤라인"
+      ],
+      "aliases": [
+        "卡洛琳",
+        "绿发"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Clint",
+      "zh": "克林特",
+      "group": "原版",
+      "ko": [
+        "클린트"
+      ],
+      "aliases": [
+        "铁匠"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Demetrius",
+      "zh": "德米特里厄斯",
+      "group": "原版",
+      "ko": [
+        "드미트리우스"
+      ],
+      "aliases": [
+        "德米",
+        "科学家",
+        "德米特里",
+        "老德"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Dwarf",
+      "zh": "矮人",
+      "group": "原版",
+      "ko": [
+        "드워프"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Elliott",
+      "zh": "艾利欧特",
+      "group": "原版",
+      "ko": [
+        "엘리엇"
+      ],
+      "aliases": [
+        "艾略特",
+        "埃利奥特",
+        "作家",
+        "诗人"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Emily",
+      "zh": "艾米丽",
+      "group": "原版",
+      "ko": [
+        "에밀리"
+      ],
+      "aliases": [
+        "艾米莉",
+        "蓝发"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Evelyn",
+      "zh": "艾芙琳",
+      "group": "原版",
+      "ko": [
+        "에블린"
+      ],
+      "aliases": [
+        "伊芙琳",
+        "老奶奶"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Fizz",
+      "zh": "菲兹",
+      "group": "原版",
+      "ko": [
+        "피즈"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "George",
+      "zh": "乔治",
+      "group": "原版",
+      "ko": [
+        "조지"
+      ],
+      "aliases": [
+        "老爷爷"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Gil",
+      "zh": "吉尔",
+      "group": "原版",
+      "ko": [
+        "길"
+      ],
+      "aliases": [
+        "冒险家公会"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Governor",
+      "zh": "州长",
+      "group": "原版",
+      "ko": [
+        "주지사"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Grandpa",
+      "zh": "爷爷",
+      "group": "原版",
+      "ko": [
+        "할아버지"
+      ],
+      "aliases": [
+        "祖父"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Gunther",
+      "zh": "纲瑟",
+      "group": "原版",
+      "ko": [
+        "군터",
+        "건터"
+      ],
+      "aliases": [
+        "冈瑟",
+        "博物馆长",
+        "馆长"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Gus",
+      "zh": "格斯",
+      "group": "原版",
+      "ko": [
+        "거스"
+      ],
+      "aliases": [
+        "酒馆老板"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Haley",
+      "zh": "海莉",
+      "group": "原版",
+      "ko": [
+        "헤일리"
+      ],
+      "aliases": [
+        "海利",
+        "金发",
+        "海丽"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Harvey",
+      "zh": "哈维",
+      "group": "原版",
+      "ko": [
+        "하비"
+      ],
+      "aliases": [
+        "医生"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Henchman",
+      "zh": "手下",
+      "group": "原版",
+      "ko": [
+        "부하"
+      ],
+      "aliases": [
+        "随从"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jas",
+      "zh": "贾斯",
+      "group": "原版",
+      "ko": [
+        "재스"
+      ],
+      "aliases": [
+        "小女孩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jodi",
+      "zh": "乔迪",
+      "group": "原版",
+      "ko": [
+        "조디"
+      ],
+      "aliases": [
+        "乔蒂"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Kent",
+      "zh": "肯特",
+      "group": "原版",
+      "ko": [
+        "켄트"
+      ],
+      "aliases": [
+        "退伍军人"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Krobus",
+      "zh": "科罗布斯",
+      "group": "原版",
+      "ko": [
+        "크로버스"
+      ],
+      "aliases": [
+        "小黑",
+        "暗影人"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Leah",
+      "zh": "莉亚",
+      "group": "原版",
+      "ko": [
+        "레아"
+      ],
+      "aliases": [
+        "利亚",
+        "艺术家"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Leo",
+      "zh": "雷欧",
+      "group": "原版",
+      "ko": [
+        "레오"
+      ],
+      "aliases": [
+        "莱奥",
+        "鹦鹉男孩",
+        "ParrotBoy"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lewis",
+      "zh": "刘易斯",
+      "group": "原版",
+      "ko": [
+        "루이스"
+      ],
+      "aliases": [
+        "路易斯",
+        "镇长"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Linus",
+      "zh": "莱纳斯",
+      "group": "原版",
+      "ko": [
+        "라이너스"
+      ],
+      "aliases": [
+        "流浪汉",
+        "帐篷老人"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Marlon",
+      "zh": "马龙",
+      "group": "原版",
+      "ko": [
+        "말론"
+      ],
+      "aliases": [
+        "冒险家",
+        "玛龙"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Marnie",
+      "zh": "玛妮",
+      "group": "原版",
+      "ko": [
+        "마니"
+      ],
+      "aliases": [
+        "牧场主"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Maru",
+      "zh": "玛鲁",
+      "group": "原版",
+      "ko": [
+        "마루"
+      ],
+      "aliases": [
+        "马鲁",
+        "发明家"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Morris",
+      "zh": "莫里斯",
+      "group": "原版",
+      "ko": [
+        "모리스"
+      ],
+      "aliases": [
+        "Joja经理"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "MrQi",
+      "zh": "齐先生",
+      "group": "原版",
+      "ko": [
+        "미스터 Qi",
+        "치"
+      ],
+      "aliases": [
+        "齐",
+        "Mr. Qi",
+        "Qi"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Pam",
+      "zh": "帕姆",
+      "group": "原版",
+      "ko": [
+        "팸"
+      ],
+      "aliases": [
+        "潘姆",
+        "巴士司机"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "ParrotBoy",
+      "zh": "雷欧",
+      "group": "原版",
+      "ko": [
+        "레오"
+      ],
+      "aliases": [
+        "莱奥",
+        "鹦鹉男孩",
+        "Leo"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Penny",
+      "zh": "潘妮",
+      "group": "原版",
+      "ko": [
+        "페니"
+      ],
+      "aliases": [
+        "佩妮"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Pierre",
+      "zh": "皮埃尔",
+      "group": "原版",
+      "ko": [
+        "피에르"
+      ],
+      "aliases": [
+        "杂货店老板"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "ProfessorSnail",
+      "zh": "蜗牛教授",
+      "group": "原版",
+      "ko": [
+        "달팽이 교수"
+      ],
+      "aliases": [
+        "教授",
+        "SafariGuy",
+        "Professor Snail"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Robin",
+      "zh": "罗宾",
+      "group": "原版",
+      "ko": [
+        "로빈"
+      ],
+      "aliases": [
+        "木匠"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "SafariGuy",
+      "zh": "蜗牛教授",
+      "group": "原版",
+      "ko": [
+        "달팽이 교수"
+      ],
+      "aliases": [
+        "教授",
+        "ProfessorSnail",
+        "Safari Guy"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sam",
+      "zh": "山姆",
+      "group": "原版",
+      "ko": [
+        "샘"
+      ],
+      "aliases": [
+        "萨姆"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sandy",
+      "zh": "桑迪",
+      "group": "原版",
+      "ko": [
+        "샌디"
+      ],
+      "aliases": [
+        "沙漠商店"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sebastian",
+      "zh": "塞巴斯蒂安",
+      "group": "原版",
+      "ko": [
+        "세바스찬"
+      ],
+      "aliases": [
+        "塞巴",
+        "塞巴斯",
+        "seb",
+        "sebbie"
+      ],
+      "numeric_aliases": [
+        "384"
+      ]
+    },
+    {
+      "id": "Shane",
+      "zh": "谢恩",
+      "group": "原版",
+      "ko": [
+        "셰인"
+      ],
+      "aliases": [
+        "肖恩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Vincent",
+      "zh": "文森特",
+      "group": "原版",
+      "ko": [
+        "빈센트"
+      ],
+      "aliases": [
+        "小男孩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Willy",
+      "zh": "威利",
+      "group": "原版",
+      "ko": [
+        "윌리"
+      ],
+      "aliases": [
+        "渔夫"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Wizard",
+      "zh": "法师",
+      "group": "原版",
+      "ko": [
+        "마법사"
+      ],
+      "aliases": [
+        "巫师",
+        "马格努斯",
+        "Magnus",
+        "Rasmodius"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Alesia",
+      "zh": "阿莱西亚",
+      "group": "SVE",
+      "ko": [
+        "알레시아"
+      ],
+      "aliases": [
+        "阿蕾西亚",
+        "阿莱西娅"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Andy",
+      "zh": "安迪",
+      "group": "SVE",
+      "ko": [
+        "앤디"
+      ],
+      "aliases": [
+        "安迪大叔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Apples",
+      "zh": "阿普尔",
+      "group": "SVE",
+      "ko": [
+        "애플스"
+      ],
+      "aliases": [
+        "苹果",
+        "阿普尔斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Camilla",
+      "zh": "卡米拉",
+      "group": "SVE",
+      "ko": [
+        "카밀라"
+      ],
+      "aliases": [
+        "卡蜜拉",
+        "卡米菈"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Claire",
+      "zh": "克莱尔",
+      "group": "SVE",
+      "ko": [
+        "클레어"
+      ],
+      "aliases": [
+        "克蕾儿",
+        "克莱儿"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Isaac",
+      "zh": "艾萨克",
+      "group": "SVE",
+      "ko": [
+        "아이작"
+      ],
+      "aliases": [
+        "以撒",
+        "伊萨克"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lance",
+      "zh": "兰斯",
+      "group": "SVE",
+      "ko": [
+        "랜스"
+      ],
+      "aliases": [
+        "蓝斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Magnus",
+      "zh": "马格努斯",
+      "group": "SVE",
+      "ko": [
+        "마그너스"
+      ],
+      "aliases": [
+        "法师",
+        "巫师",
+        "拉斯莫迪斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Martin",
+      "zh": "马丁",
+      "group": "SVE",
+      "ko": [
+        "마틴"
+      ],
+      "aliases": [
+        "马汀"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Morgan",
+      "zh": "摩根",
+      "group": "SVE",
+      "ko": [
+        "모건"
+      ],
+      "aliases": [
+        "小摩根"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Olivia",
+      "zh": "奥利维亚",
+      "group": "SVE",
+      "ko": [
+        "올리비아"
+      ],
+      "aliases": [
+        "奥莉薇娅",
+        "奥利维娅",
+        "奥莉维亚"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Peaches",
+      "zh": "皮奇斯",
+      "group": "SVE",
+      "ko": [
+        "피치스"
+      ],
+      "aliases": [
+        "桃子",
+        "皮奇"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Rasmodia",
+      "zh": "拉斯莫迪亚",
+      "group": "SVE",
+      "ko": [
+        "라스모디아"
+      ],
+      "aliases": [
+        "女法师",
+        "女巫法师",
+        "拉斯莫迪娅"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Scarlett",
+      "zh": "斯嘉丽",
+      "group": "SVE",
+      "ko": [
+        "스칼렛"
+      ],
+      "aliases": [
+        "斯佳丽",
+        "斯卡莱特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sophia",
+      "zh": "索菲娅",
+      "group": "SVE",
+      "ko": [
+        "소피아"
+      ],
+      "aliases": [
+        "索菲亚",
+        "索菲",
+        "苏菲娅"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Susan",
+      "zh": "苏珊",
+      "group": "SVE",
+      "ko": [
+        "수잔"
+      ],
+      "aliases": [
+        "苏珊大妈"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Victor",
+      "zh": "维克多",
+      "group": "SVE",
+      "ko": [
+        "빅터"
+      ],
+      "aliases": [
+        "维克托",
+        "维可多",
+        "维琪"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Acorn",
+      "zh": "橡果",
+      "group": "里奇赛德村",
+      "ko": [
+        "에이콘"
+      ],
+      "aliases": [
+        "橡子"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Aguar",
+      "zh": "阿瓜尔",
+      "group": "里奇赛德村",
+      "ko": [
+        "아과르"
+      ],
+      "aliases": [
+        "阿古尔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Alissa",
+      "zh": "阿丽莎",
+      "group": "里奇赛德村",
+      "ko": [
+        "알리사"
+      ],
+      "aliases": [
+        "艾丽莎",
+        "阿莉莎"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Anton",
+      "zh": "安东",
+      "group": "里奇赛德村",
+      "ko": [
+        "안톤"
+      ],
+      "aliases": [
+        "安东尼"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Ariah",
+      "zh": "阿丽娅",
+      "group": "里奇赛德村",
+      "ko": [
+        "아리아"
+      ],
+      "aliases": [
+        "艾莉亚"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Belinda",
+      "zh": "贝琳达",
+      "group": "里奇赛德村",
+      "ko": [
+        "벨린다"
+      ],
+      "aliases": [
+        "贝林达"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Bert",
+      "zh": "伯特",
+      "group": "里奇赛德村",
+      "ko": [
+        "버트"
+      ],
+      "aliases": [
+        "博特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Blair",
+      "zh": "布莱尔",
+      "group": "里奇赛德村",
+      "ko": [
+        "블레어"
+      ],
+      "aliases": [
+        "布雷尔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Bliss",
+      "zh": "布利斯",
+      "group": "里奇赛德村",
+      "ko": [
+        "블리스"
+      ],
+      "aliases": [
+        "布里丝"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Bryle",
+      "zh": "布莱尔",
+      "group": "里奇赛德村",
+      "ko": [
+        "브라이얼"
+      ],
+      "aliases": [
+        "布赖尔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Carmen",
+      "zh": "卡门",
+      "group": "里奇赛德村",
+      "ko": [
+        "카르멘"
+      ],
+      "aliases": [
+        "卡蔓"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Corine",
+      "zh": "科琳",
+      "group": "里奇赛德村",
+      "ko": [
+        "코린"
+      ],
+      "aliases": [
+        "柯琳"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Daia",
+      "zh": "黛娅",
+      "group": "里奇赛德村",
+      "ko": [
+        "다이아"
+      ],
+      "aliases": [
+        "达亚",
+        "黛亚"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Ezekiel",
+      "zh": "伊齐基尔",
+      "group": "里奇赛德村",
+      "ko": [
+        "에제키엘"
+      ],
+      "aliases": [
+        "以西结",
+        "伊泽基尔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Faye",
+      "zh": "菲",
+      "group": "里奇赛德村",
+      "ko": [
+        "페이"
+      ],
+      "aliases": [
+        "菲伊"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Flor",
+      "zh": "弗洛尔",
+      "group": "里奇赛德村",
+      "ko": [
+        "플로르"
+      ],
+      "aliases": [
+        "芙洛",
+        "弗洛"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Freddie",
+      "zh": "弗雷迪",
+      "group": "里奇赛德村",
+      "ko": [
+        "프레디"
+      ],
+      "aliases": [
+        "弗莱迪"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Ian",
+      "zh": "伊恩",
+      "group": "里奇赛德村",
+      "ko": [
+        "이안"
+      ],
+      "aliases": [
+        "伊安"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Irene",
+      "zh": "艾琳",
+      "group": "里奇赛德村",
+      "ko": [
+        "아이린"
+      ],
+      "aliases": [
+        "伊琳"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jeric",
+      "zh": "杰里克",
+      "group": "里奇赛德村",
+      "ko": [
+        "제릭"
+      ],
+      "aliases": [
+        "杰瑞克"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jio",
+      "zh": "吉奥",
+      "group": "里奇赛德村",
+      "ko": [
+        "지오"
+      ],
+      "aliases": [
+        "乔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "June",
+      "zh": "朱恩",
+      "group": "里奇赛德村",
+      "ko": [
+        "준"
+      ],
+      "aliases": [
+        "琼",
+        "六月"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Keahi",
+      "zh": "凯希",
+      "group": "里奇赛德村",
+      "ko": [
+        "케아히"
+      ],
+      "aliases": [
+        "凯阿希"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Kenneth",
+      "zh": "肯尼斯",
+      "group": "里奇赛德村",
+      "ko": [
+        "케네스"
+      ],
+      "aliases": [
+        "肯尼"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Kiarra",
+      "zh": "琪亚拉",
+      "group": "里奇赛德村",
+      "ko": [
+        "키아라"
+      ],
+      "aliases": [
+        "奇亚拉"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Kiwi",
+      "zh": "奇异果",
+      "group": "里奇赛德村",
+      "ko": [
+        "키위"
+      ],
+      "aliases": [
+        "猕猴桃"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lenny",
+      "zh": "莱尼",
+      "group": "里奇赛德村",
+      "ko": [
+        "레니"
+      ],
+      "aliases": [
+        "兰尼"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lola",
+      "zh": "洛拉",
+      "group": "里奇赛德村",
+      "ko": [
+        "롤라"
+      ],
+      "aliases": [
+        "萝拉"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lorenzo",
+      "zh": "洛伦佐",
+      "group": "里奇赛德村",
+      "ko": [
+        "로렌조"
+      ],
+      "aliases": [
+        "罗伦佐"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Louie",
+      "zh": "路易",
+      "group": "里奇赛德村",
+      "ko": [
+        "루이"
+      ],
+      "aliases": [
+        "路易斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Maddie",
+      "zh": "玛蒂",
+      "group": "里奇赛德村",
+      "ko": [
+        "매디"
+      ],
+      "aliases": [
+        "麦迪",
+        "玛迪"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Maive",
+      "zh": "梅芙",
+      "group": "里奇赛德村",
+      "ko": [
+        "메이브"
+      ],
+      "aliases": [
+        "梅薇"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Malachi",
+      "zh": "玛拉基",
+      "group": "里奇赛德村",
+      "ko": [
+        "말라키"
+      ],
+      "aliases": [
+        "马拉基"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Naomi",
+      "zh": "娜奥米",
+      "group": "里奇赛德村",
+      "ko": [
+        "나오미"
+      ],
+      "aliases": [
+        "直美"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Olga",
+      "zh": "奥尔加",
+      "group": "里奇赛德村",
+      "ko": [
+        "올가"
+      ],
+      "aliases": [
+        "欧嘉"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Paula",
+      "zh": "宝拉",
+      "group": "里奇赛德村",
+      "ko": [
+        "폴라"
+      ],
+      "aliases": [
+        "保拉"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Philip",
+      "zh": "菲利普",
+      "group": "里奇赛德村",
+      "ko": [
+        "필립"
+      ],
+      "aliases": [
+        "菲利浦"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Pika",
+      "zh": "皮卡",
+      "group": "里奇赛德村",
+      "ko": [
+        "피카"
+      ],
+      "aliases": [
+        "皮卡丘"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Raeriyala",
+      "zh": "蕾莉亚拉",
+      "group": "里奇赛德村",
+      "ko": [
+        "레리얄라"
+      ],
+      "aliases": [
+        "蕾莉亚"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Richard",
+      "zh": "理查德",
+      "group": "里奇赛德村",
+      "ko": [
+        "리처드"
+      ],
+      "aliases": [
+        "理查"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sean",
+      "zh": "肖恩",
+      "group": "里奇赛德村",
+      "ko": [
+        "숀"
+      ],
+      "aliases": [
+        "西恩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Shanice",
+      "zh": "莎妮丝",
+      "group": "里奇赛德村",
+      "ko": [
+        "샤니스"
+      ],
+      "aliases": [
+        "沙妮丝"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Shiro",
+      "zh": "白",
+      "group": "里奇赛德村",
+      "ko": [
+        "시로"
+      ],
+      "aliases": [
+        "希罗",
+        "小白"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sonny",
+      "zh": "桑尼",
+      "group": "里奇赛德村",
+      "ko": [
+        "소니"
+      ],
+      "aliases": [
+        "索尼"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Trinnie",
+      "zh": "特琳妮",
+      "group": "里奇赛德村",
+      "ko": [
+        "트리니"
+      ],
+      "aliases": [
+        "崔妮"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Ysabelle",
+      "zh": "伊莎贝尔",
+      "group": "里奇赛德村",
+      "ko": [
+        "이자벨"
+      ],
+      "aliases": [
+        "伊莎贝拉",
+        "伊莎"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Yuuma",
+      "zh": "悠马",
+      "group": "里奇赛德村",
+      "ko": [
+        "유마"
+      ],
+      "aliases": [
+        "优马"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Zayne",
+      "zh": "赞恩",
+      "group": "里奇赛德村",
+      "ko": [
+        "제인"
+      ],
+      "aliases": [
+        "泽恩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Aideen",
+      "zh": "艾丁",
+      "group": "东斯卡普",
+      "ko": [
+        "아이딘"
+      ],
+      "aliases": [
+        "艾迪恩",
+        "艾登"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Beatrice",
+      "zh": "比阿特丽斯",
+      "group": "东斯卡普",
+      "ko": [
+        "베아트리스"
+      ],
+      "aliases": [
+        "碧翠丝",
+        "比阿特丽克斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Cirrus",
+      "zh": "西鲁斯",
+      "group": "东斯卡普",
+      "ko": [
+        "시러스"
+      ],
+      "aliases": [
+        "卷云",
+        "西勒斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Dylan",
+      "zh": "迪伦",
+      "group": "东斯卡普",
+      "ko": [
+        "딜런"
+      ],
+      "aliases": [
+        "狄伦"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Eli",
+      "zh": "伊莱",
+      "group": "东斯卡普",
+      "ko": [
+        "일라이"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Eloise",
+      "zh": "埃洛伊丝",
+      "group": "东斯卡普",
+      "ko": [
+        "엘로이즈"
+      ],
+      "aliases": [
+        "埃洛伊兹",
+        "埃洛",
+        "小埃"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Hector",
+      "zh": "赫克托",
+      "group": "东斯卡普",
+      "ko": [
+        "헥터"
+      ],
+      "aliases": [
+        "赫克特",
+        "海克托"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Henry",
+      "zh": "亨利",
+      "group": "东斯卡普",
+      "ko": [
+        "헨리"
+      ],
+      "aliases": [
+        "老亨利"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jacob",
+      "zh": "雅各布",
+      "group": "东斯卡普",
+      "ko": [
+        "제이콥"
+      ],
+      "aliases": [
+        "雅各",
+        "雅各布叔叔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jasper",
+      "zh": "贾斯珀",
+      "group": "东斯卡普",
+      "ko": [
+        "재스퍼"
+      ],
+      "aliases": [
+        "碧玉",
+        "贾斯伯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Jessie",
+      "zh": "杰西",
+      "group": "东斯卡普",
+      "ko": [
+        "제시"
+      ],
+      "aliases": [
+        "杰茜"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Joseph",
+      "zh": "约瑟夫",
+      "group": "东斯卡普",
+      "ko": [
+        "조셉"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Josephine",
+      "zh": "约瑟芬",
+      "group": "东斯卡普",
+      "ko": [
+        "조세핀"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Juliet",
+      "zh": "朱丽叶",
+      "group": "东斯卡普",
+      "ko": [
+        "줄리엣"
+      ],
+      "aliases": [
+        "茱丽叶",
+        "朱丽叶特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Kat",
+      "zh": "凯特",
+      "group": "东斯卡普",
+      "ko": [
+        "캣"
+      ],
+      "aliases": [
+        "卡特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lavril",
+      "zh": "拉芙丽尔",
+      "group": "东斯卡普",
+      "ko": [
+        "라브릴"
+      ],
+      "aliases": [
+        "拉芙莉尔",
+        "拉夫丽尔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lexi",
+      "zh": "莱克西",
+      "group": "东斯卡普",
+      "ko": [
+        "렉시"
+      ],
+      "aliases": [
+        "莱克茜",
+        "蕾克西"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Mateo",
+      "zh": "马特奥",
+      "group": "东斯卡普",
+      "ko": [
+        "마테오"
+      ],
+      "aliases": [
+        "马特欧",
+        "马泰奥"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Mia",
+      "zh": "米娅",
+      "group": "东斯卡普",
+      "ko": [
+        "미아"
+      ],
+      "aliases": [
+        "米亚"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Nora",
+      "zh": "诺拉",
+      "group": "东斯卡普",
+      "ko": [
+        "노라"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Rodney",
+      "zh": "罗德尼",
+      "group": "东斯卡普",
+      "ko": [
+        "로드니"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Rosa",
+      "zh": "罗莎",
+      "group": "东斯卡普",
+      "ko": [
+        "로사"
+      ],
+      "aliases": [
+        "萝莎",
+        "罗萨"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sen",
+      "zh": "森",
+      "group": "东斯卡普",
+      "ko": [
+        "센"
+      ],
+      "aliases": [],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sterling",
+      "zh": "斯特林",
+      "group": "东斯卡普",
+      "ko": [
+        "스털링"
+      ],
+      "aliases": [
+        "斯特灵"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Tristan",
+      "zh": "特里斯坦",
+      "group": "东斯卡普",
+      "ko": [
+        "트리스탄"
+      ],
+      "aliases": [
+        "崔斯坦"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Victoria",
+      "zh": "维多利亚",
+      "group": "东斯卡普",
+      "ko": [
+        "빅토리아"
+      ],
+      "aliases": [
+        "Vicky"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Albert",
+      "zh": "艾伯特",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Albert",
+        "艾伯特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Annika",
+      "zh": "安妮卡",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Annika",
+        "安妮卡"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Arkwright",
+      "zh": "阿克赖特",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Arkwright",
+        "阿克赖特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Arvey",
+      "zh": "阿维",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Arvey",
+        "阿维"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Boowis",
+      "zh": "BOO易斯",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Boowis",
+        "BOO易斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Coconut",
+      "zh": "椰子",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Coconut",
+        "椰子"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Coffey",
+      "zh": "科菲",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Coffey",
+        "科菲"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Cupid",
+      "zh": "丘比特",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Cupid",
+        "丘比特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "EdwardSDS",
+      "zh": "爱德华",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "EdwardSDS",
+        "爱德华"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Eleonora",
+      "zh": "埃莉诺拉",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Eleonora",
+        "埃莉诺拉"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Finn",
+      "zh": "Finn",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Finn"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Fivesongs",
+      "zh": "五歌",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Fivesongs",
+        "五歌"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Garnet",
+      "zh": "盖瑞特",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Garnet",
+        "盖瑞特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Hovsep",
+      "zh": "霍夫塞普",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Hovsep",
+        "霍夫塞普"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Incubus",
+      "zh": "魅魔",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Incubus",
+        "魅魔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lane",
+      "zh": "莱恩",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Lane",
+        "莱恩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Lucas",
+      "zh": "卢卡斯",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Lucas",
+        "卢卡斯"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Luoli",
+      "zh": "洛离",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Luoli",
+        "洛离"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Maria",
+      "zh": "玛利亚",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Maria",
+        "玛利亚"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Meowth",
+      "zh": "素材猎人",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Meowth",
+        "素材猎人"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Mew",
+      "zh": "咪咪",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Mew",
+        "咪咪"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Moore",
+      "zh": "莫尔",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Moore",
+        "莫尔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Peipei",
+      "zh": "呸呸",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Peipei",
+        "呸呸"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Pelette",
+      "zh": "佩莱特",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Pelette",
+        "佩莱特"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Rane",
+      "zh": "瑞恩",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Rane",
+        "瑞恩"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Raymond",
+      "zh": "雷蒙德",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Raymond",
+        "雷蒙德"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Regla",
+      "zh": "Regla",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Regla"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Ricehit",
+      "zh": "兔子",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Ricehit",
+        "兔子"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Sariel",
+      "zh": "白井",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Sariel",
+        "白井"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Shichiyo",
+      "zh": "七曜",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Shichiyo",
+        "七曜"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Siren",
+      "zh": "小塞",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Siren",
+        "小塞"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Strangeuncle",
+      "zh": "奇怪的大叔",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Strangeuncle",
+        "奇怪的大叔"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Teresa",
+      "zh": "特蕾莎",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Teresa",
+        "特蕾莎"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Theodor",
+      "zh": "西奥多",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Theodor",
+        "西奥多"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Trinity",
+      "zh": "崔妮蒂",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Trinity",
+        "崔妮蒂"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Uriel",
+      "zh": "乌列",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Uriel",
+        "乌列"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Wendy",
+      "zh": "温蒂",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Wendy",
+        "温蒂"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Wim",
+      "zh": "维姆",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Wim",
+        "维姆"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Xenia",
+      "zh": "芝妮雅",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Xenia",
+        "芝妮雅"
+      ],
+      "numeric_aliases": []
+    },
+    {
+      "id": "Yunmo",
+      "zh": "云墨",
+      "group": "七宗罪(SDS)",
+      "ko": [],
+      "aliases": [
+        "Yunmo",
+        "云墨"
+      ],
+      "numeric_aliases": []
+    }
+  ]
+}
